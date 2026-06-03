@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093900405626",
+    "project_id": "reimbursementapp-6bc13",
+    "storage_bucket": "reimbursementapp-6bc13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093900405626:android:1e9b7f08f69ac72cafa4c3",
+        "android_client_info": {
+          "package_name": "com.example.ereimbursementapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYPQ3_sT4OCpWkGPodwvgCI5DTL-ZS8bY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
